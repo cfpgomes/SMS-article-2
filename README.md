@@ -1,6 +1,6 @@
 # SMS-article-2
 
-This repository contains the code and data files for the article "A Systematic Mapping Study on Quantum and Quantum-inspired Algorithms in Operations Research" by Claudio Gomes, João Paulo Fernandes, Gabriel Falcao, Soummya Kar, and Sridhar Tayur. The article is under review for publication in the journal "ACM Computing Surveys".
+This repository contains the code and data files for the article "A Systematic Mapping Study on Quantum and Quantum-inspired Algorithms in Operations Research" by Claudio Gomes, João Paulo Fernandes, Gabriel Falcao, Soummya Kar, and Sridhar Tayur. The article was published in the journal "ACM Computing Surveys", available at [https://doi.org/10.1145/3700874](https://doi.org/10.1145/3700874).
  
 ## Main Code File and Running Instructions
 
